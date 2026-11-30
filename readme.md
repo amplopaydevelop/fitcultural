@@ -8,6 +8,33 @@ Vamos apresentar a Lia e colocá-la em situações do dia a dia. Você nos diz *
 
 Não existe resposta certa.
 
+## Sobre a AmploPay
+
+A **AmploPay** é uma plataforma de **gateway de pagamentos e checkout** para negócios digitais que vendem em alto volume. Cuidamos do caminho do dinheiro: da hora em que o comprador paga até o produtor poder sacar o que vendeu.
+
+Para os produtores de conteúdo (quem vende cursos, mentorias e outros produtos digitais), isso significa acompanhar vendas, consultar saldo e pedir saque, pelo painel ou pelo aplicativo. Por trás disso existe muita tecnologia, e também gente que ajuda o produtor quando algo não sai como esperado. É nesse trabalho que entra a vaga de **Suporte Técnico e Desenvolvimento**.
+
+### Como é trabalhar aqui
+
+Nosso clima é **leve e despojado**: café, suco e refrigerante à vontade, pacoquinha na copa e marmita no almoço. Mas o foco é **resultado**.
+
+O que valorizamos no dia a dia:
+- **Gente que pensa e fala.** Queremos ouvir todo mundo, e cada pessoa pode trazer ideias para melhorar o jeito como trabalhamos.
+- **Palavra cumprida.** Se você disse "vou ver isso", dá retorno, mesmo que ainda não tenha resolvido.
+- **Franqueza com respeito.** Discordâncias se resolvem direto com a pessoa, nunca pelas costas.
+- **Assumir o erro logo.** Erro assumido se resolve rápido; erro escondido vira problema.
+- **Cuidado com o que é dos outros:** o dinheiro e as informações dos nossos clientes, e o espaço dos colegas.
+- **Disciplina com horário e combinados.** Levamos a sério pontualidade e aviso antecipado.
+
+### Conheça a AmploPay
+- Site: https://www.amplopay.com.br/#sobre
+- Instagram: https://instagram.com/amplopay
+- Aplicativo: https://apps.apple.com/mx/app/amplopay/id6748853266
+
+> Este repositório faz parte de um processo seletivo. Todos os dados, nomes e valores usados aqui são **fictícios**.
+
+Aqui queremos conhecer como você pensa e conversa com as pessoas, e usamos a Lia, uma personagem fictícia, para isso.
+
 ## Como funciona
 | Fase | Quando | O que fazer |
 |---|---|---|
